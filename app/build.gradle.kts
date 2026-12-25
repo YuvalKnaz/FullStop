@@ -36,6 +36,8 @@ android {
 }
 
 dependencies {
+    implementation("org.tensorflow:tensorflow-lite:2.16.1")
+    implementation("org.opencv:opencv:4.10.0")
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
